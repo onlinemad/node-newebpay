@@ -1,1 +1,1 @@
-module.exports = require('./lib/newebpay')
+export { default } from './lib/newebpay.js'
